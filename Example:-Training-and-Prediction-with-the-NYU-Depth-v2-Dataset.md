@@ -1,0 +1,42 @@
+# Tutorial on how to train a random forest on the NYU Depth v2 dataset
+
+## Step 1: Build CURFIL ##
+Build and install `curfil` as described in [https://github.com/deeplearningais/curfil#building].
+
+## Step 2: Download ##
+Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/test split file `splits.mat` (2.6 kB).
+
+## Step 3: Convert ##
+Convert the dataset into a format that CURFIL can read.
+We include the scripts in [scripts/NYU](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU)
+
+`# python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat master-thesis/nyu_convert/splits.mat <NYU_DIRECTORY>`
+
+`<output-directory>` will contain the converted testing and training images in a folder with the according name.
+
+## Step 4: Training ##
+
+We continue to train a random forest after the dataset is converted.
+Training is done using the `curfil_train` binary. It requires to specify a set of parameters that are described in [Parameters](Parameters).
+
+The following example shows training with parameters that we found to yield good segmentation accuracy on the NYU Depth v2 dataset.
+
+`bash
+curfil_train --folderTraining <NYU_DIRECTORY>/training \
+             --trees 3 \
+             --samplesPerImage 4537 \
+             --featureCount 5729 \
+             --minSampleCount 204 \
+             --maxDepth 18 \
+             --boxRadius 111 \
+             --regionSize 3 \
+             --numThresholds 20 \
+             --ignoreColor '0,0,0' \
+             --trainTreesSequentially true \
+             --mode gpu \
+             --outputFolder <OUTPUT_DIR>
+`
+
+The statement will train a random forest with three trees on the GPU.
+
+[nyu][http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html]
