@@ -38,7 +38,7 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
 ```
 
 The statement will train a random forest with three trees on the GPU.
-The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON format.
+The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON files.
 
 ### Step 5: Prediction ###
 
