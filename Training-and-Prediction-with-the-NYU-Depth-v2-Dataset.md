@@ -17,7 +17,7 @@ python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat master-thesis/nyu_conv
 ### Step 4: Training ###
 
 We continue to train a random forest after the dataset is converted.
-Training is done using the `curfil_train` binary. It requires to specify a set of parameters that are described in [Parameters](Parameters).
+Training is done using the `curfil_train` binary. It requires to specify a set of parameters that are described in [Training Parameters](Training-Parameters).
 
 The following example shows training with parameters that we found to yield good segmentation accuracy on the NYU Depth v2 dataset.
 
