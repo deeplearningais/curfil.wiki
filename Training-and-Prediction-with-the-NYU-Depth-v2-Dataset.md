@@ -1,5 +1,5 @@
 ### Step 1: Build CURFIL ###
-Build and install `CURFIL` as described in [https://github.com/deeplearningais/curfil#building].
+Build and install `CURFIL` as described in (https://github.com/deeplearningais/curfil#building).
 
 ### Step 2: Download ###
 Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/test split file `splits.mat` (2.6 kB).
