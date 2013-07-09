@@ -11,7 +11,7 @@ We include the scripts in [scripts/NYU](https://github.com/deeplearningais/curfi
 ```bash
 python -O scripts/NYU/convert.py \
           nyu_depth_v2_labeled.mat \
-          master-thesis/nyu_convert/splits.mat \
+          splits.mat \
           <NYU_DIRECTORY>
 ```
 `<NYU_DIRECTORY>` will contain the converted testing and training images in a folder with the according name.
