@@ -1,0 +1,1 @@
+![Visualization of a visual feature.](https://github.com/deeplearningais/curfil/raw/master/doc/visual-feature.png)
