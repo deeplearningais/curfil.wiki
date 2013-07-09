@@ -1,2 +1,3 @@
+- [Documentation of Visual Features](wiki/Visual-Features)
 - [Documentation of Training Parameters](wiki/Training-Parameters)
 - Example: [Training and Prediction with the NYU Depth v2 Dataset](wiki/Training-and-Prediction-with-the-NYU-Depth-v2-Dataset)
