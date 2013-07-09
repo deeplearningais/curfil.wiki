@@ -39,3 +39,11 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
 
 The statement will train a random forest with three trees on the GPU.
 The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON format.
+
+### Step 5: Prediction ###
+
+```bash
+curfil_predict <PREDICTION_DIR> <NYU_DIRECTORY>/testing <OUTPUT_DIR>/tree*.gz
+```
+
+The prediction will load the tree files `<OUTPUT_DIR>/tree{0-2}.json.gz` and perform a dense pixel-wise prediction of all test images in `<NYU-DIRECTORY>/testing`. It will write the prediction result to <PREDICTION_DIR> and will log the segmentation accuracy measures.
