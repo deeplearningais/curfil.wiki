@@ -12,7 +12,7 @@ We include the scripts in [scripts/NYU](https://github.com/deeplearningais/curfi
 python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat master-thesis/nyu_convert/splits.mat 
 <NYU_DIRECTORY>
 ```
-`<output-directory>` will contain the converted testing and training images in a folder with the according name.
+`<NYU_DIRECTORY>` will contain the converted testing and training images in a folder with the according name.
 
 ## Step 4: Training ##
 
@@ -38,5 +38,6 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
 ```
 
 The statement will train a random forest with three trees on the GPU.
+The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON format.
 
 [nyu][http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html]
