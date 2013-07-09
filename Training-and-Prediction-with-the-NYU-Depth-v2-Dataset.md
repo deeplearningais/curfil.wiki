@@ -11,7 +11,7 @@ We provide python scripts in [scripts/NYU](https://github.com/deeplearningais/cu
 ```bash
 python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat splits.mat <NYU_DIRECTORY>
 ```
-`<NYU_DIRECTORY>` will contain the converted testing and training images in a folder with the according name.
+`<NYU_DIRECTORY>` will contain the converted training and testing images in two subdirectories `training` and `testing`, respectively..
 
 ### Step 4: Training ###
 
