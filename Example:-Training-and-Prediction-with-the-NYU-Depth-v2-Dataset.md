@@ -1,5 +1,3 @@
-# Tutorial on how to train a random forest on the NYU Depth v2 dataset
-
 ## Step 1: Build CURFIL ##
 Build and install `curfil` as described in [https://github.com/deeplearningais/curfil#building].
 
