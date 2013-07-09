@@ -58,12 +58,12 @@ Required. Number of threshold candidates that are selected for the evaluation of
 #### `--boxRadius <NUM>`
 Required. Specifies the interval from which to sample the offsets of the rectangular regions: [-NUM, +NUM]. Unit: pixel meter.
 
-See the [documentation of visual features](wiki/Visual-Features) for more details.
+See the [documentation of visual features](Visual-Features) for more details.
 
 #### `--regionSize <NUM>`
 Required. Specified the interval from which to sample the width and height of the rectangular regions: [1, NUM].
 
-See the [documentation of visual features](wiki/Visual-Features) for more details.
+See the [documentation of visual features](Visual-Features) for more details.
 
 ### Performance Parameters
 
