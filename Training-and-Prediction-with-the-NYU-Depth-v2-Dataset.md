@@ -1,8 +1,8 @@
 ### Step 1: Build CURFIL ###
-Build and install `CURFIL` as described in (https://github.com/deeplearningais/curfil#building).
+Build and install `CURFIL` as described in the [README](https://github.com/deeplearningais/curfil#building).
 
 ### Step 2: Download ###
-Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/test split file `splits.mat` (2.6 kB).
+Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html.
 
 ### Step 3: Convert ###
 Convert the dataset into a format that CURFIL can read.
@@ -39,5 +39,3 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
 
 The statement will train a random forest with three trees on the GPU.
 The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON format.
-
-[nyu][http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html]
