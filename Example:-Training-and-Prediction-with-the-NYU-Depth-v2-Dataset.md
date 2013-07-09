@@ -19,7 +19,7 @@ Training is done using the `curfil_train` binary. It requires to specify a set o
 
 The following example shows training with parameters that we found to yield good segmentation accuracy on the NYU Depth v2 dataset.
 
-`bash
+```bash
 curfil_train --folderTraining <NYU_DIRECTORY>/training \
              --trees 3 \
              --samplesPerImage 4537 \
@@ -33,7 +33,7 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
              --trainTreesSequentially true \
              --mode gpu \
              --outputFolder <OUTPUT_DIR>
-`
+```
 
 The statement will train a random forest with three trees on the GPU.
 
