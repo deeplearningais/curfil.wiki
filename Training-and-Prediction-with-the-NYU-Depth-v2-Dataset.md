@@ -6,7 +6,7 @@ Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/t
 
 ### Step 3: Convert ###
 Convert the dataset into a format that CURFIL can read.
-We include the scripts in [scripts/NYU](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU)
+We provide python scripts in [scripts/NYU](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU).
 
 ```bash
 python -O scripts/NYU/convert.py \
