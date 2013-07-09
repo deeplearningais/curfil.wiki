@@ -1,10 +1,10 @@
-## Step 1: Build CURFIL ##
-Build and install `curfil` as described in [https://github.com/deeplearningais/curfil#building].
+### Step 1: Build CURFIL ###
+Build and install `CURFIL` as described in [https://github.com/deeplearningais/curfil#building].
 
-## Step 2: Download ##
+### Step 2: Download ###
 Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB) and the train/test split file `splits.mat` (2.6 kB).
 
-## Step 3: Convert ##
+### Step 3: Convert ###
 Convert the dataset into a format that CURFIL can read.
 We include the scripts in [scripts/NYU](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU)
 
@@ -14,7 +14,7 @@ python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat master-thesis/nyu_conv
 ```
 `<NYU_DIRECTORY>` will contain the converted testing and training images in a folder with the according name.
 
-## Step 4: Training ##
+### Step 4: Training ###
 
 We continue to train a random forest after the dataset is converted.
 Training is done using the `curfil_train` binary. It requires to specify a set of parameters that are described in [Parameters](Parameters).
