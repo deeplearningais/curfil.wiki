@@ -8,7 +8,13 @@ and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silb
 
 ### Step 3: Convert ###
 Convert the dataset into a format that CURFIL can read.
-We provide python scripts in [scripts/NYU](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU).
+We provide the python scripts [scripts/NYU/convert.py](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU/convert.py) to do this job.
+
+The python scripts requires the modules [h5py][h5py], [scipy][scipy], [numpy][numpy] and [joblib][joblib].
+You can for example [install the modules](http://docs.python.org/2/install/) for your user with:
+```bash
+easy_install --prefix=~/.local h5py scipy numpy joblib
+```
 
 ```bash
 python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat splits.mat <NYU_DIRECTORY>
@@ -48,3 +54,8 @@ curfil_predict <PREDICTION_DIR> <NYU_DIRECTORY>/testing <OUTPUT_DIR>/tree*.gz
 ```
 
 The prediction will load the tree files `<OUTPUT_DIR>/tree{0-2}.json.gz` and perform a dense pixel-wise prediction of all test images in `<NYU-DIRECTORY>/testing`. It will write the prediction result to <PREDICTION_DIR> and will log the segmentation accuracy measures.
+
+[h5py]: https://pypi.python.org/pypi/h5py
+[scipy]: https://pypi.python.org/pypi/scipy
+[numpy]: https://pypi.python.org/pypi/numpy
+[joblib]: https://pypi.python.org/pypi/joblib
