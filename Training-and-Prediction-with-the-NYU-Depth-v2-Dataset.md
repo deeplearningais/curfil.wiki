@@ -10,10 +10,10 @@ and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silb
 Convert the dataset into a format that CURFIL can read.
 We provide the python scripts [scripts/NYU/convert.py](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU/convert.py) to do this job.
 
-The python scripts requires the modules [h5py][h5py], [scipy][scipy], [numpy][numpy] and [joblib][joblib].
+The python scripts requires the modules [h5py][h5py], [scipy][scipy], [skimage][skimage], [numpy][numpy] and [joblib][joblib].
 You can for example [install the modules](http://docs.python.org/2/install/) for your user with:
 ```bash
-easy_install --prefix=~/.local h5py scipy numpy joblib
+easy_install --prefix=~/.local h5py scipy skimage numpy joblib
 ```
 _Hint: Manually create the non-existing directories if the `easy_install` command fails._
 
@@ -62,5 +62,6 @@ The prediction will load the tree files `<OUTPUT_DIR>/tree{0-2}.json.gz` and per
 
 [h5py]: https://pypi.python.org/pypi/h5py
 [scipy]: https://pypi.python.org/pypi/scipy
+[skimage]: https://pypi.python.org/pypi/skimage
 [numpy]: https://pypi.python.org/pypi/numpy
 [joblib]: https://pypi.python.org/pypi/joblib
