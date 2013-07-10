@@ -13,7 +13,7 @@ We provide the python scripts [scripts/NYU/convert.py](https://github.com/deeple
 The python scripts requires the modules [h5py][h5py], [scipy][scipy], [scikit-image][scikit-image], [numpy][numpy] and [joblib][joblib].
 You can for example [install the modules](http://docs.python.org/2/install/) for your user with:
 ```bash
-easy_install --prefix=~/.local h5py scipy scikit-image cython numpy joblib
+easy_install --prefix=~/.local h5py scipy scikit-image numpy joblib
 ```
 _Hint: Manually create the non-existing directories if the `easy_install` command fails._
 
