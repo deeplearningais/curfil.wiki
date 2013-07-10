@@ -15,10 +15,13 @@ You can for example [install the modules](http://docs.python.org/2/install/) for
 ```bash
 easy_install --prefix=~/.local h5py scipy numpy joblib
 ```
+Now you can run the actual conversion with:
 
 ```bash
 python -O scripts/NYU/convert.py nyu_depth_v2_labeled.mat splits.mat <NYU_DIRECTORY>
 ```
+
+It uses joblib to spawn multiple processes that convert the dataset in parallel. Still, it can take some time on a slow machine.
 `<NYU_DIRECTORY>` will contain the converted training and testing images in two subdirectories `training` and `testing`, respectively.
 
 ### Step 4: Training ###
