@@ -4,7 +4,6 @@ Build and install `CURFIL` as described in the [README](https://github.com/deepl
 ### Step 2: Download ###
 Download the labeled dataset `nyu_depth_v2_labeled.mat` (2.8 GB)
 from http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html,
-
 and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silberman/projects/indoor_scene_seg_sup.html.
 
 ### Step 3: Convert ###
