@@ -1,5 +1,5 @@
 #### `--folderTraining <FOLDER>` ###
-Required. Folder that contains training images. All images must have the same size. The format of the dataset is describe in [the README](https://github.com/deeplearningais/curfil#dataset-format) in more detail.
+Required. Folder that contains training images. All images must have the same size. The format of the dataset is described in [the README](https://github.com/deeplearningais/curfil#dataset-format) in more detail.
 
 #### `--outputFolder <FOLDER>` ###
 Required. Folder where the trained trees are stored to.
