@@ -16,6 +16,7 @@ Default: True
 
 #### `--useDepthFilling <BOOL>` ###
 Optional. Whether to do simple depth filling.
+Simple depth filling reconstructs missing depth information by taking depth of neighboring pixels.
 
 Default: False
 
