@@ -15,6 +15,8 @@ You can for example [install the modules](http://docs.python.org/2/install/) for
 ```bash
 easy_install --prefix=~/.local h5py scipy numpy joblib
 ```
+_Hint: Manually create the directory if the `easy_install` command fails._
+
 Now you can run the actual conversion with:
 
 ```bash
