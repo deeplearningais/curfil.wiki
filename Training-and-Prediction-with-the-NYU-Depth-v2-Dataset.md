@@ -46,8 +46,6 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
              --regionSize 3 \
              --numThresholds 20 \
              --ignoreColor '0,0,0' \
-             --trainTreesSequentially true \
-             --mode gpu \
              --outputFolder <OUTPUT_DIR>
 ```
 
