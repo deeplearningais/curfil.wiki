@@ -10,7 +10,7 @@
 
 | Parameter                          |  Required  |  Default   | Description |
 |------------------------------------|------------|------------|-------------|
-| <tt>--useCIELab&nbsp;BOOL</tt>     | No         | True       | Whether to convert images to CIElab color space before training. |
+| <tt>--useCIELab&nbsp;BOOL</tt>     | No         | True       | Whether to convert images to [CIELab color space](https://en.wikipedia.org/wiki/Lab_color_space#CIELAB) before training. |
 | <tt>--useDepthFilling&nbsp;BOOL    | No         | False      | Whether to do simple depth filling. Simple depth filling reconstructs missing depth information by taking depth of neighboring pixels. |
 
 ### Sampling of Training Images ##
