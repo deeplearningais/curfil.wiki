@@ -8,10 +8,12 @@ and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silb
 
 ### Step 3: Convert ###
 Convert the dataset into a format that CURFIL can read.
-We provide the python scripts [scripts/NYU/convert.py](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU/convert.py) to do this job.
+We provide a python script ([scripts/NYU/convert.py](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU/convert.py)) to convert the Matlab file of the NYU Depth v2 dataset to the [CURFIL dataset format](https://github.com/deeplearningais/curfil/#dataset-format), which is a set of PNG images.
 
 The python scripts requires the modules [h5py][h5py], [scipy][scipy], [scikit-image][scikit-image], [numpy][numpy] and [joblib][joblib].
-You can for example [install the modules](http://docs.python.org/2/install/) for your user with:
+
+We recommend to use [easy_install](http://docs.python.org/2/install/) or [pip in a virtualenv](http://www.virtualenv.org/) to install the python modules.
+Example:
 ```bash
 easy_install --prefix=~/.local h5py scipy scikit-image numpy joblib
 ```
