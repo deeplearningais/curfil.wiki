@@ -46,7 +46,7 @@
 | <tt>--deviceId&nbsp;NUM</tt>          | No         | 0          | GPU device id that is used for training. Can occur multiple times. Training of multiple trees happens on different GPU devices in such a case. Only necessary if acceleration mode is GPU. |
 | <tt>--numThreads&nbsp;NUM</tt>        | No         | Number of CPU cores in your system | Number of threads that are used for training. |
 | <tt>--imageCacheSize&nbsp;NUM</tt>    | No         | 0 (automatic) | Image cache size on the GPU in Megabytes. 0 means automatic adjustment. Try to adjust this parameter if the GPU is out of memory during training. |
-| <tt>--trainTreesSequentially&nbsp;BOOL</tt> | No   | True         | Whether to train trees in the forest sequentially instead of training in parallel. This helps to reduce memory resources on the GPU without significantly affecting runtime performance. Parallel training on GPU is currently to be considered as an experimental feature. |
+| <tt>--trainTreesInParallel&nbsp;BOOL</tt> | No   | False         | Whether to train multiple trees in the forest sequentially (default) or in parallel. Sequential training reduces memory consumption on the GPU without significantly affecting runtime performance. Parallel training on GPU is currently to be considered as an experimental feature. |
 | <tt>--profile&nbsp;BOOL</tt>                | No |  False        | Enable or disable profiling output. Disabled by default. |
 
 ### Miscellaneous ##
