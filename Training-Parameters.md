@@ -1,3 +1,5 @@
+### Basics
+
 | Parameter                          |  Required  |  Default   | Description |
 |------------------------------------|------------|------------|-------------|
 | <tt>--folderTraining&nbsp;FOLDER</tt>   |  Yes       |            | Folder that contains training images. All images must have the same size. The format of the dataset is described in [the README](https://github.com/deeplearningais/curfil#dataset-format) in more detail. |
