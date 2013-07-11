@@ -1,4 +1,4 @@
-### Basics
+### Basic Parameters
 
 | Parameter                          |  Required  |  Default   | Description |
 |------------------------------------|------------|------------|-------------|
