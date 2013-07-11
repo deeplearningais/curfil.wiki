@@ -10,12 +10,12 @@ and the train/test split file `splits.mat` (2.6 kB) from http://cs.nyu.edu/~silb
 Convert the dataset into a format that CURFIL can read.
 We provide a python script ([scripts/NYU/convert.py](https://github.com/deeplearningais/curfil/tree/master/scripts/NYU/convert.py)) to convert the Matlab file of the NYU Depth v2 dataset to the [CURFIL dataset format](https://github.com/deeplearningais/curfil/#dataset-format), which is a set of PNG images.
 
-The python scripts requires the modules [h5py][h5py], [scipy][scipy], [scikit-image][scikit-image], [numpy][numpy] and [joblib][joblib].
+The python scripts requires the modules [h5py][h5py], [scipy][scipy], [scikit-image][scikit-image], [numpy][numpy], [png][png] and [joblib][joblib].
 
 We recommend to use [easy_install](http://docs.python.org/2/install/) or [pip in a virtualenv](http://www.virtualenv.org/) to install the python modules.
 Example:
 ```bash
-easy_install --prefix=~/.local h5py scipy scikit-image numpy joblib
+easy_install --prefix=~/.local h5py scipy scikit-image numpy png joblib
 ```
 _Hint: Manually create the non-existing directories if the `easy_install` command fails._
 
@@ -64,4 +64,5 @@ The prediction will load the tree files `<OUTPUT_DIR>/tree{0-2}.json.gz` and per
 [scipy]: https://pypi.python.org/pypi/scipy
 [scikit-image]: https://pypi.python.org/pypi/scikit-image
 [numpy]: https://pypi.python.org/pypi/numpy
+[png]: https://pypi.python.org/pypi/png
 [joblib]: https://pypi.python.org/pypi/joblib
