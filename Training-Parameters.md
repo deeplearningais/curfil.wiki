@@ -40,7 +40,7 @@
 
 | Parameter                             |  Required  |  Default   | Description |
 |---------------------------------------|------------|------------|-------------|
-| <tt>--mode&nbsp;MODE</tt>             | No         | gpu        | Acceleration mode. MODE is 'gpu' (default), 'cpu' or 'compare'. Compare is only used for debugging purposes. It executes all code on GPU and on CPU and compares the result. |
+| <tt>--mode&nbsp;MODE</tt>             | No         | gpu        | Acceleration mode. <tt>MODE</tt> is 'gpu' (default), 'cpu' or 'compare'. Compare is only used for debugging purposes. It executes all code on GPU and on CPU and compares the result. |
 | <tt>--deviceId&nbsp;NUM</tt>          | No         | 0          | GPU device id that is used for training. Can occur multiple times. Training of multiple trees happens on different GPU devices in such a case. Only necessary if acceleration mode is GPU. |
 | <tt>--numThreads&nbsp;NUM</tt>        | No         | Number of CPU cores in your system | Number of threads that are used for training. |
 | <tt>--imageCacheSize&nbsp;NUM</tt>    | No         | 0 (automatic) | Image cache size on the GPU in Megabytes. 0 means automatic adjustment. Try to adjust this parameter if the GPU is out of memory during training. |
