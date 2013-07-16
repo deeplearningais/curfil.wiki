@@ -28,11 +28,10 @@ int main(void) {
     // store the prediction result
     prediction.save("prediction.png");
 
-    // calculate pixel accuracy and the confusion matrix
-
     // load the ground truth labeling
     curfil::LabelImage groundTruth("01234_ground_truth.png");
 
+    // calculate pixel accuracy and the confusion matrix
     curfil::ConfusionMatrix confusionMatrix;
     double accuracy = curfil::calculatePixelAccuracy(prediction, groundTruth, false, &confusionMatrix);
     std::cout << "pixel accuracy without void: " << accuracy << std::endl;
