@@ -10,3 +10,20 @@ The other process fetches a new trial and evaluates a loss function which is min
 The parameter search space is defined by the process which inserts new trials to the database.
 
 ## Example ##
+
+In the following we show an example how to run a Hyperopt parameter search for random forests on the [NYU Depth v2](http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2) dataset.
+
+1. Make sure a MongoDB database is up and running.
+2. Adjust the parameter search space in the [scripts/hyperopt/hyperopt_search.py](https://github.com/deeplearningais/curfil/blob/master/scripts/hyperopt/hyperopt_search.py#L12) script.
+3. Install the required python modules, especially [hyperopt](https://pypi.python.org/pypi/hyperopt) and run the script: `python scripts/hyperopt/hyperopt_search.py`
+4. Launch the Hyperopt parameter evaluation on your CUDA machines by using `curfil_hyperopt`. We assume that you have already [downloaded and converted the NYU Depth v2 dataset](Training-and-Prediction-with-the-NYU-Depth-v2-Dataset#step-3-convert).
+
+```bash
+curfil_hyperopt --url MONGODB_URL --db DATABASE --experiment EXPERIMENT \
+                --trainingFolder NYU_FOLDER/training
+                --testingFolder NYU_FOLDER/testing
+                --ignoreColor '0,0,0'
+                --lossFunction classAccuracyNoVoid
+                --deviceId GPU_DEVICE_ID
+```
+
