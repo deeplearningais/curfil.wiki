@@ -8,7 +8,7 @@
 
 ## Hyperopt ##
 
--[Documentation of Hyperopt Parameter Search](wiki/Hyperopt-Parameter-Search) with curfil.
+- [Documentation of Hyperopt Parameter Search](wiki/Hyperopt-Parameter-Search) with curfil.
 
 ## Examples ##
 
