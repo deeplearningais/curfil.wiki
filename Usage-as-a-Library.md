@@ -33,7 +33,8 @@ int main(void) {
 
     // calculate pixel accuracy and the confusion matrix
     curfil::ConfusionMatrix confusionMatrix;
-    double accuracy = curfil::calculatePixelAccuracy(prediction, groundTruth, false, &confusionMatrix);
+    bool includeVoid = false;
+    double accuracy = curfil::calculatePixelAccuracy(prediction, groundTruth, includeVoid, &confusionMatrix);
     std::cout << "pixel accuracy without void: " << accuracy << std::endl;
 
     // print the confusion matrix
