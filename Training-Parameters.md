@@ -43,7 +43,7 @@
 | Parameter                             |  Required  |  Default   | Description |
 |---------------------------------------|------------|------------|-------------|
 | <tt>--mode&nbsp;MODE</tt>             | No         | gpu        | Acceleration mode. <tt>MODE</tt> is 'gpu' (default), 'cpu' or 'compare'. Compare is only used for debugging purposes. It executes all code on GPU and on CPU and compares the result. |
-| <tt>--deviceId&nbsp;NUM</tt>          | No         | 0          | GPU device id that is used for training. Can occur multiple times. Training of multiple trees happens on different GPU devices in such a case. Only necessary if acceleration mode is GPU. |
+| <tt>--deviceId&nbsp;NUM</tt>          | No         | 0          | GPU device id that is used for training. Only necessary if acceleration mode is GPU. |
 | <tt>--numThreads&nbsp;NUM</tt>        | No         | Number of CPU cores in your system | Number of threads that are used for training. |
 | <tt>--imageCacheSize&nbsp;NUM</tt>    | No         | 0 (automatic) | Image cache size on the GPU in Megabytes. 0 means automatic adjustment. Try to adjust this parameter if the GPU is out of memory during training. |
 | <tt>--trainTreesInParallel&nbsp;BOOL</tt> | No   | False         | Whether to train multiple trees in the forest sequentially (default) or in parallel. Sequential training reduces memory consumption on the GPU without significantly affecting runtime performance. Parallel training on GPU is currently to be considered as an experimental feature. |
