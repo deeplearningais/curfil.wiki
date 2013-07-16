@@ -21,8 +21,6 @@ int main(void) {
 
     // load a RGB-D image from disk for prediction
     curfil::RGBDImage image("01234_colors.png", "01234_depth.png");
-    // load the ground truth labeling
-    curfil::LabelImage groundTruth("01234_ground_truth.png");
 
     // execute the actual prediction
     curfil::LabelImage prediction = forest.predict(image);
@@ -31,6 +29,10 @@ int main(void) {
     prediction.save("prediction.png");
 
     // calculate pixel accuracy and the confusion matrix
+
+    // load the ground truth labeling
+    curfil::LabelImage groundTruth("01234_ground_truth.png");
+
     curfil::ConfusionMatrix confusionMatrix;
     double accuracy = curfil::calculatePixelAccuracy(prediction, groundTruth, false, &confusionMatrix);
     std::cout << "pixel accuracy without void: " << accuracy << std::endl;
