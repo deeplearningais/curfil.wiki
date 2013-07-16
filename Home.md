@@ -10,7 +10,7 @@
 
 ### Hyperopt
 
-- [Hyperopt Parameter Search](wiki/Hyperopt-Parameter-Search) with curfil.
+- [Hyperopt Parameter Search](wiki/Hyperopt-Parameter-Search)
 
 ### Examples
 
