@@ -1,4 +1,4 @@
-The following code shows an example of how to use `CURFIL` as a C++ library.
+The following code shows an example of how to use `CURFIL` as C++ library.
 
 The example assumes that you already trained a random forest with three trees which are located in the current folder.
 
