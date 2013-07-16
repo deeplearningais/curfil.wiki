@@ -20,10 +20,10 @@ In the following we show an example how to run a Hyperopt parameter search for r
 
 ```bash
 curfil_hyperopt --url MONGODB_URL --db DATABASE --experiment EXPERIMENT \
-                --trainingFolder NYU_FOLDER/training
-                --testingFolder NYU_FOLDER/testing
-                --ignoreColor '0,0,0'
-                --lossFunction classAccuracyNoVoid
+                --trainingFolder NYU_FOLDER/training \
+                --testingFolder NYU_FOLDER/testing \
+                --ignoreColor '0,0,0' \
+                --lossFunction classAccuracyNoVoid \
                 --deviceId GPU_DEVICE_ID
 ```
 
