@@ -3,8 +3,8 @@
 | Parameter                          |  Required  |  Default   | Description |
 |------------------------------------|------------|------------|-------------|
 | <tt>--folderTesting&nbsp;FOLDER</tt>   |  Yes       |            | Folder that contains images for prediction. All images must have the same size. The format of the dataset is described in [the README](https://github.com/deeplearningais/curfil#dataset-format) in more detail. |
-| <tt>--folderPrediction&nbsp;FOLDER</tt>   |  No       | Empty (No prediction images written)           | Folder to output prediction images to. Leave empty to suppress writing of prediction images. |
 | <tt>--treeFile&nbsp;FILE</tt>     |  Yes       |            | Path to one of the trees in the random forest in the compressed JSON format. This parameter can (it usually does) occur multiple times. |
+| <tt>--folderPrediction&nbsp;FOLDER</tt>   |  No       | Empty (No prediction images written)           | Folder to output prediction images to. Leave empty to suppress writing of prediction images. |
 | <tt>--writeProbabilityImages&nbsp;BOOL</tt>   |  No       | False           | Whether to write PNGs with the per-class probabilities of the prediction. |
 
 ### Dataset Preprocessing
