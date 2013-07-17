@@ -20,7 +20,7 @@
 | <tt>--mode&nbsp;MODE</tt>             | No         | gpu        | Acceleration mode. <tt>MODE</tt> is 'gpu' (default), 'cpu' or 'compare'. Compare is only used for debugging purposes. It executes all code on GPU and on CPU and compares the result. |
 | <tt>--deviceId&nbsp;NUM</tt>          | No         | 0          | GPU device id that is used for training. Only necessary if acceleration mode is GPU. |
 | <tt>--numThreads&nbsp;NUM</tt>        | No         | Number of CPU cores in your system | Number of threads that are used for training. |
-| <tt>--profile&nbsp;BOOL</tt>                | No |  False        | Enable or disable profiling output. |
+| <tt>--profile&nbsp;BOOL</tt>                | No |  False        | Whether to enable profiling output. |
 
 ### Special Parameters
 
