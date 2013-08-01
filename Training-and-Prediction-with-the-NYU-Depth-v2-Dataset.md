@@ -64,5 +64,5 @@ The prediction will load the tree files `<OUTPUT_DIR>/tree{0-2}.json.gz` and per
 [scipy]: https://pypi.python.org/pypi/scipy
 [scikit-image]: https://pypi.python.org/pypi/scikit-image
 [numpy]: https://pypi.python.org/pypi/numpy
-[png]: https://pypi.python.org/pypi/png
+[pypng]: https://pypi.python.org/pypi/png
 [joblib]: https://pypi.python.org/pypi/joblib
