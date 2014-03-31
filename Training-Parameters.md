@@ -38,6 +38,7 @@
 | <tt>--numThresholds&nbsp;NUM</tt>     | Yes        |            | Number of threshold candidates that are selected for the evaluation of the best node split criterion. |
 | <tt>--boxRadius&nbsp;NUM</tt>         | Yes        |            | Specifies the interval from which to sample the offsets of the rectangular regions: `[-NUM, +NUM]`. Unit: pixel meter. See the [documentation of visual features](Visual-Features) for more details. |
 | <tt>--regionSize&nbsp;NUM</tt>        | Yes        |            | Specified the interval from which to sample the width and height of the rectangular regions: `[1, NUM]`. See the [documentation of visual features](Visual-Features) for more details. |
+| <tt>--horizontalFlipping&nbsp;BOOL</tt>| Yes        |            | Whether data is augmented with horizontally flipped images. |
 
 ### Performance Parameters
 
