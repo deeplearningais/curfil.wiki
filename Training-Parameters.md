@@ -21,7 +21,7 @@
 | <tt>--subsamplingType&nbsp;TYPE</tt>  | No         | 'classUniform' | Type of sampling. <tt>TYPE</tt> is either `pixelUniform` or `classUniform`. Pixel uniform sampling draws pixel uniformly from an image. Class uniform sampling draws pixels such that the number of pixels per class is equal amongst all classes. |
 | <tt>--maxImages&nbsp;NUM</tt>         | No         | 0 (automatic) | Maximum number of images to load for training each tree. Set to 0 if all images should be loaded. Note that every tree in a forest gets a different random sample of images. |
 | <tt>--ignoreColor&nbsp;R,G,B</tt>     | No         |            | Skip sampling of pixels with this color. Format: R,G,B where 0 <= R,G,B <= 255. This option is typically used to skip sampling of black pixels which indicate `void` in the ground truth. Multiple occurrences are possible to skip sampling of more than one color. |
-| <tt>--useDepthImages&nbsp;BOOL</tt>   | No         |            | Whether depth images are available and should be used in training. |
+| <tt>--useDepthImages&nbsp;BOOL</tt>   | No         | True       | Whether depth images are available and should be used in training. |
 
 ### Stopping Criteria ##
 
@@ -38,7 +38,7 @@
 | <tt>--numThresholds&nbsp;NUM</tt>     | Yes        |            | Number of threshold candidates that are selected for the evaluation of the best node split criterion. |
 | <tt>--boxRadius&nbsp;NUM</tt>         | Yes        |            | Specifies the interval from which to sample the offsets of the rectangular regions: `[-NUM, +NUM]`. Unit: pixel meter. See the [documentation of visual features](Visual-Features) for more details. |
 | <tt>--regionSize&nbsp;NUM</tt>        | Yes        |            | Specified the interval from which to sample the width and height of the rectangular regions: `[1, NUM]`. See the [documentation of visual features](Visual-Features) for more details. |
-| <tt>--horizontalFlipping&nbsp;BOOL</tt>| Yes        |            | Whether data is augmented with horizontally flipped images. |
+| <tt>--horizontalFlipping&nbsp;BOOL</tt>| No        | False      | Whether data is augmented with horizontally flipped images. |
 
 ### Performance Parameters
 
