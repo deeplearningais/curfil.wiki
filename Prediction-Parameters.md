@@ -27,3 +27,4 @@
 | Parameter                             |  Required  |  Default   | Description |
 |---------------------------------------|------------|------------|-------------|
 | <tt>--histogramBias&nbsp;BIAS</tt>             | No         | 0.0        | Histogram bias where 0 <= BIAS <= 1.0. TODO: more detailed documentation. |
+| <tt>--useLabelsPrior&nbsp;BOOL</tt>             | No         | True        | Whether to multiply histograms by the labels prior. |
