@@ -23,7 +23,8 @@ curfil_hyperopt --url MONGODB_URL --db DATABASE --experiment EXPERIMENT \
                 --trainingFolder NYU_FOLDER/training \
                 --testingFolder NYU_FOLDER/testing \
                 --ignoreColor '0,0,0' \
-                --lossFunction classAccuracyNoVoid \
+                --lossFunction classAccuracyWithoutVoid \
+                --subsamplingType classUniform \
                 --deviceId GPU_DEVICE_ID
 ```
 
