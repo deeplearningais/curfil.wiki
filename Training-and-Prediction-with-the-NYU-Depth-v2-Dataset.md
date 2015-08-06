@@ -49,6 +49,8 @@ curfil_train --folderTraining <NYU_DIRECTORY>/training \
              --outputFolder <OUTPUT_DIR>
 ```
 
+if your GPU has a very large memory, this might give you CUDA errors. In this case, limit the `--imageCacheSize`.
+
 The statement will train a random forest with three trees on the GPU.
 The three trees of the random forest is the trained model which is stored in `<OUTPUT_DIR>` as compressed JSON files, one file per tree.
 
